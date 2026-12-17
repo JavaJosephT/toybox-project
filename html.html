@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+  <script crossorigin="anonymous"
+    integrity="sha256-P4IlcYIfOn3YB0zga4ZJhrt/OdwjOrKSQsdxQykVcM4="
+    src="https://code.jquery.com/jquery-4.1.0.js"></script>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Rubiks Cubes</title>
+  <script defer="" src="js.js"></script>
+  <link href="css.css" rel="stylesheet" />
+</head>
+
+<body>
+  <header>
+    <nav class="nav" id="nav">
+      <img alt="Rubik's Cube" class="logo" src="images/rubiks3x3.png" />
+      <span class="nav-item" id="nav-item-span">
+        <img alt="rubik's cube logo" src="images/rubiks logo.png" />
+        <p class="nav-items" id="nav-item-1"></p>
+        <p class="nav-items" id="nav-item-2"></p>
+        <p class="nav-items" id="nav-item-3"></p>
+      </span>
+    </nav>
+  </header>
+  <main>
+    <div>
+      <h1 id="toy-header">Rubiks Cube Info</h1>
+      <p>Turn To Learn up to 54 facts and pictures!</p>
+    </div>
+    <!--
+       
+        Blue side: 2x2 Cube
+        Green Side: 3x3 cube
+        Orange Side: 4x4 Cube
+
+        Red side: Timers
+        White side: Cases
+        Yellow side: Mats
+
+        Total facts: 54
+            --6 images (Center of each cube)
+            --24 Fun Facts (4 In a cross, excluding center)
+            --24 Informational(4 on each corner of side)
+        -->
+    <section class="cube grid" id="cube grid">
+      <span class="red-side sub-side" id="red-side">
+        <p class="description cross grid-item" id="grid-item">Timers are used to
+          well... keep track of time!</p>
+        <p class="description corner grid-item" id="grid-item">They are a
+          necessity for speedrunners!</p>
+        <p class="description cross grid-item" id="grid-item">The fastest
+          recorded record for solving a 2x2 cube is 0.39 seconds!</p>
+        <p class="description corner grid-item" id="grid-item">The most known
+          and used timer officially recorded is the OFFICIAL rubiks timer!</p>
+        <p class="description cross grid-item">The fastest recorded time for
+          solving a 3x3 is 2.51 seconds!</p>
+        <img alt="A blue rubiks cube timer with yellow hand pads"
+          class="img grid-item center" id="grid-item" src="images/timer.png" />
+        <p class="description cross grid-item" id="grid-item">The record for
+          solving a 5x5 is 34.94 seconds!</p>
+        <p class="description corner grid-item" id="grid-item">The record for
+          solving a 4x4 is 15.18 seconds!</p>
+        <p class="description corner grid-item" id="grid-item">There are 17
+          official events, but there are over 200 unnofical events for
+          speedcubing!</p>
+      </span>
+      <span class="white-side sub-side" id="white-side">
+        <p class="description cross grid-item" id="brand">Cases are sold by GAN
+          and QiYi primarily.</p>
+        <p class="description corner grid-item" id="description">Cases are used
+          to protect the cube and keep it in good condition, as well as to
+          provide a better grip for the cube.</p>
+        <p class="description cross grid-item">The quickest production process
+          in rubiks cube making is TYPICALLY cases! Shockingly, well not
+          shocking.</p>
+        <p class="description corner grid-item" id="description">Cases are kept
+          in many different sides, like cubes, or even just a simple bag!</p>
+        <p class="description cross grid-item">Cases are made of many different
+          materials, but they're primarily made of plastic.</p>
+        <img alt="A navy blue case with a rubiks cube inside of it!"
+          class="img grid-item center" id="case-img" src="images/case.png" />
+        <p class="description cross grid-item">Cases are made in many different
+          colors, but the most common color is black.</p>
+        <p class="description corner grid-item">Cases are made in many different
+          shapes, but the most common shape is a rectangular prism.</p>
+        <p class="description corner grid-item">Cases are made in many different
+          sizes, but the most common size is 6 inches by 6 inches by 6 inches.
+        </p>
+      </span>
+      <span class="yellow-side sub-side" id="yellow-side">
+        <p class="description corner grid-item">Mats had been used since the
+          first RECORDED rubik's cube record, which was in the 1930's!</p>
+        <p class="description cross grid-item">Mats have stayed relatively the
+          same, because how would you even change a mat???</p>
+        <p class="description corner grid-item">Mats are used to protect the
+          cube and the surface it is on, as well as to provide a better grip for
+          the cube.</p>
+        <p class="description cross grid-item">Mats are sold by SpeedStack and
+          GAN primarily.</p>
+        <img alt="A rubix cubed theme mat, with cube designs embedded in it!"
+          class="img grid-item center" id="mat-img" src="images/mat.png" />
+        <p class="description cross grid-item">Mats are made of many different
+          materials, but they're primarily made of rubber.</p>
+        <p class="description corner grid-item">Mats are made in many different
+          shapes, but the most common shape is a rectangle with curved edges.
+        </p>
+        <p class="description cross grid-item">Mats are made in many different
+          colors, but the most common color is blue.</p>
+        <p class="description corner grid-item">Mats are made in many different
+          sizes, but the most common size is 12 inches by 12 inches.</p>
+      </span>
+      <span class="blue-side sub-side" id="blue-side">
+        <p class="description corner grid-item">The 2x2 Rubiks cube was the
+          second model ever made, being made in 1981 for easier solving and
+          marketing!</p>
+        <p class="description cross grid-item">Some key brands that sell the 2x2
+          are GAN and the original Rubik's brand!</p>
+        <p class="description corner grid-item">The most well-known variant of
+          the 2x2 rubiks cube is the Skewb!</p>
+        <p class="description cross grid-item">The 3x3 Rubiks cube was the first
+          model ever made, being made in 1974 for the purpose of 3D modeling and
+          space training.</p>
+        <img alt="A 3x3 Rubiks Cube" class="img grid-item center" id="img2"
+          src="images/rubiks3x3.png" />
+        <p class="description cross grid-item">Some key brands that sell the 3x3
+          are GAN and the original Rubik's brand!</p>
+        <p class="description corner grid-item"> The 4x4 Rubik's cube was made
+          in 1981, and marked the Sebesteny cube, with NO center pieces!</p>
+        <p class="description cross grid-item">Initially, The cube was made for
+          a harder challenge, called "Rubik's Revenge"</p>
+        <p class="description corner grid-item">Now, there's a lot of
+          collectible gold and metallic versions!</p>
+      </span>
+      <span class="green-side sub-side" id="green-side">
+        <p class="description corner grid-item">There have been many different
+          solving methods, the first one that actually has a name was the
+          "Corners Method" By Erno Rubik!</p>
+        <p class="description cross grid-item">This method involved orienting
+          the bottom layer methods, and was made in 1974!</p>
+        <p class="description corner grid-item">Newer methods include CFOP,
+          ROUX, and the Beginners Method!</p>
+        <p class="description cross grid-item">There are way too many notable
+          influencers that have helped the hobby grow, like Carykh and Jperm!
+        </p>
+        <img
+          alt="Youtuber J-perm's profile picture, referencing the influencers!"
+          class="img grid-item center" id="img2" src="images/jperm.png" />
+        <p class="description cross grid-item">These influencers make things
+          like rubiks cube art, tutorial solving videos, and fun challenges!</p>
+        <p class="description corner grid-item">The content that these
+          influencers make is primarily within Youtube.</p>
+        <p class="description cross grid-item">The most subscribed speedcubing
+          channel had previously belonged to Feliks Zemdegs, who has 475,000
+          subscribers - and he's a two time world champ!</p>
+        <p class="description corner grid-item">Now, it belongs to J-Perm, at a
+          whopping TWO MILLION SUBSCRIBERS!</p>
+      </span>
+      <span class="orange-side sub-side" id="orange-side">
+        <p class="description corner grid-item">There are over 300 different
+          types of rubiks cubes manufactured!</p>
+        <p class="description cross grid-item">These inclued the well known
+          names like the 3x3 and 2x2, and the mysteries like the megamynx!</p>
+        <p class="description corner grid-item">Newer rubiks cubes tend to have
+          more sides, due to the difficulty requested as of late...</p>
+        <p class="description cross grid-item">The image below contains my
+          (Joseph's) personal favorite cube! </p>
+        <img
+          alt="6-sided skewb that turns very uniquely, has a diamond in the middle too!"
+          class="img grid-item center" id="img2" src="images/skewb.png" />
+        <p class="description cross grid-item">This is the Skewb, and it
+          contains an incredbily unique turning pattern that is simply unmatched
+          by any other cube made!</p>
+        <p class="description corner grid-item">This site was made by Joseph
+          Tirello</p>
+        <p class="description cross grid-item">This was for our West-MEC FINAL,
+          our Toybox project!</p>
+        <p class="description corner grid-item">Now, go see the credits below!
+        </p>
+      </span>
+      <button id="cycling-button"></button>
+
+<section class="settings" id="settings-panel">
+
+    <h3>Website Settings</h3>
+
+    <button id="dark-mode">Light Mode</button>
+
+    <button id="reading-mode">Reading Mode</button>
+
+    <button id="settings-close">Close Settings</button>
+
+</section>
+
+<button id="settings-button">Settings</button>
+
+    </section>
+    <footer class="credits">
+      <p>Made in 2026, by J.T</p>
+      <p>Contributors: Joseph T</p>
+    </footer>
+  </main>
+</body>
+<!-- OLD CODE BELOW (fml) -->
+<!--<section class = "card-container" id ="interchangable" >
+        </section>
+       
+        --USED
+
+        <section class = "card-container" id = "interchangable" >
+            <section class ="timer">
+                <img src="images/timer.png" id="timer-img" alt="A blue rubiks cube timer with yellow hand pads">
+                <p id = "description">Timers are used to well... keep track of time!</p>
+                <p id = "brand">The most known and used timer officially is an OFFICIAL rubiks timer!</p>
+            </section>
+       
+        </section>
+   
+
+        <section id = "part-3" class = "sections">
+            <section class = "tip" id = "solving-methods">
+                <p id = "tip1-desc">There are many different methods to solve a Rubiks cube, but the most popular and widely used method is the CFOP method, which stands for Cross, F2L, OLL, and PLL.</p>
+                <p id = "tip1-hist">The CFOP method was created by Jessica Fridrich in the 1980s, and is still widely used today.</p>
+            </section>
+            <section class = "tip" id = "magnets-or-not">
+                <p id = "tip2-desc">Magnets are used to provide a better feel for the cube, as well as to provide a better grip for the cube.</p>
+                <p id = "tip2-hist">Magnets were first used in Rubiks cubes in 2013, and have since become a popular feature in many cubes, such as GAN cubes!</p>
+            </section>
+            Brands (Below) are going to be listed
+            <section class = "tip brands" id = "brands">
+                <h2>Brand List Below:</h2>
+                <p id = "tip3-desc">There are many different brands that sell Rubiks cubes, but the most reputable and widely used brands are GAN, QiYi, and MoYu.</p>
+                <p id = "tip3-hist">These brands have been around for many years, and have a reputation for producing high quality cubes that are used by many professional cubers.</p>
+            </section>
+        </section>
+        -->
+<!--<section class = "card-container" id="three-by-three">
+            <img src = "images/3x3cube.jpg" id = "img2" alt="A 3x3 Rubiks Cube">
+            <h3>The 2x2 Rubiks Cube</h3>
+            <p id = "desc3" class="description" >The 3x3 Rubiks cube was the first model ever made, being made in 1974 for the purpose of
+            3D modeling and space training.
+            </p>
+            <p id = "brand">Some key brands that sell the 3x3 are GAN and the original Rubik's brand!</p>
+        </section>
+        <section class = "card-container" class="description"id = "four-by-four">
+            <img src = "images/4X4CUBE.jpg" id = "img3" alt="A 4x4 Rubiks Cube">
+            <h3>The 4x4 Rubiks Cube</h3>
+            <p id = "desc4" >The 4x4 Rubiks cube was made in 1981, and is a more complex version of the 3x3 cube, with more pieces and a higher level of difficulty.
+            </p>  
+            <p id = "brand" >Some key brands that sell the 4x4 are Mofang and QiYi - the first two Asian manufacturers of Rubix Cubes!</p>
+        </section>
+-->
+<!--
+    <section id="mat">
+        <img src="" id = "mat-img">
+        <p id = "mat-desc">Mats are used to protect the cube and the surface it is on, as well as to provide a better grip for the cube.</p>
+        <p id = "mat-brand">Mats are sold by SpeedStack and GAN primarily.</p>
+    </section>
+    <section id = "containers">
+        <img src="" id = "container-img">
+        <p id = "container-desc">Containers are used to protect the cube and keep it in good condition, as well as to provide a better grip for the cube.</p>
+        <p id = "container-brand">Containers are sold by GAN and QiYi primarily.</p>
+    </section>
+-->
+
+</html>
